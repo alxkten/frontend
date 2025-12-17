@@ -1,0 +1,49 @@
+main{
+
+    h5{
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        font-size: 49px;
+        font-weight: 600;
+    }
+#site_desc{
+    display:block;
+    font-size: 16px;
+    margin: 0% 0% 25%;
+    text-align: center;
+}
+.card_showcase{
+    display:flex;
+    flex-direction: column;
+    gap:38px;
+    top:760px;
+    margin-inline: 1%;
+}
+.cards_grid{
+    justify-content: space-around;
+    display:grid;
+    width: var(--card-width)*4;
+    height: var(--card-height)*3;
+    gap:13px;
+    grid-template: 
+        'card_1 card_2 card_3 card_4'
+        'card_5 card_6 card_7 card_8'
+        'card_9 card_10 card_11 card_12';
+}
+#card_1{
+    grid-area: card_1;
+}
+#pagination{
+    margin: 100px;
+    ul{
+        list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+    li{
+    }
+    }
+}
+}

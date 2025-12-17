@@ -1,0 +1,68 @@
+.card{
+    background-color: #ffffff;
+    width:var(--card-width);
+    height:var(--card-height);
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: 0px 0px 34px hsla(0,0%,0%,9%);
+    border-radius: 12px;
+    .card_img{
+        border-radius: 12px 12px 0px 0px;
+        padding:15px;
+        height:185px; 
+        width:291px;
+        background-image: url('../assets/images/hero_portal.png');
+        background-size: cover;
+    }
+    .featured{
+        text-align: center;
+        line-height: 24px;
+        width:70px;
+        height:24px;
+        font-size: 10px;
+        font-weight: 600px;
+        color: #000000;
+        background-color: #ffffff;
+        border-radius: 100px;
+    }
+    .card_heading{
+        font-size: 20px;
+        font-weight: 600;
+    }
+    .card_desc{
+        font-size: 12px;
+        color: #969696;
+    }
+    .card_price{
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            color:#000000;
+    }
+    .button{
+        text-align: center;
+        line-height: 24px;
+        width:70px;
+        height:24px;
+        font-size: 10px;
+        font-weight: 600;
+        color: #ffffff;
+        background-color: #000000;
+        padding:6px 10px;
+        border-radius: 100px;
+    }
+    .card_bottom{
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+        gap:30px;
+    }
+    .card_price_button{
+        display: flex;
+        flex-direction: row;
+        justify-content:space-between;
+        align-items: center;
+        
+    }
+}

@@ -1,0 +1,8 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    span{
+            font-weight:500;
+            color: #969696;
+            text-decoration: line-through;
+        }
+}
